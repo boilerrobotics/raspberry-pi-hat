@@ -152,7 +152,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/b4bc3c3b-efb5-447c-b687-3d0d48927882")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -310,7 +310,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/d5f07afe-9dba-4570-8c62-38427cd5df7f")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -562,7 +562,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/4660305e-8888-426d-a6ad-8893d79b9e16")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -717,6 +717,299 @@
 			)
 		)
 	)
+	(footprint "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical"
+		(layer "F.Cu")
+		(uuid "15c3ecfc-31e5-45bd-8893-b5a179c22cb0")
+		(at 178.9 92.25)
+		(descr "AMASS female XT60, through hole, vertical, https://www.tme.eu/Document/2d152ced3b7a446066e6c419d84bb460/XT60%20SPEC.pdf")
+		(tags "XT60 female vertical")
+		(property "Reference" "J5"
+			(at 3.6 -5.3 180)
+			(layer "F.SilkS")
+			(uuid "7f8af3be-f00e-4c74-b037-e47255c8835b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 3.6 5.4 0)
+			(layer "F.Fab")
+			(uuid "10ed9127-bf77-4352-a4ff-1bcb1e69f1ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "03c8f2b9-6005-417d-8a43-3bfec2cf80ec")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ff24d6f-6297-4544-8925-bbd02c685843")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
+		(path "/6f764267-c553-48d3-8f83-460537f4df4f")
+		(sheetname "/")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -4.25 -1.6)
+			(end -4.25 1.55)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d71edea5-b2a6-4b40-a3ad-02bd7574ea3c")
+		)
+		(fp_line
+			(start -4.25 1.55)
+			(end -1.4 4.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "99a6245a-ccad-4eb7-8a87-cc3f16d7f68e")
+		)
+		(fp_line
+			(start -1.4 -4.15)
+			(end -4.25 -1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d0d4d83a-6a0d-4165-8ddd-7cc79a5efe8b")
+		)
+		(fp_line
+			(start -1.4 4.15)
+			(end 11.45 4.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b6c08263-878e-4c0f-8ee6-2dbea5649050")
+		)
+		(fp_line
+			(start 11.45 -4.15)
+			(end -1.4 -4.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ad18d314-08d4-4af5-8a63-b9d254c96470")
+		)
+		(fp_line
+			(start 11.45 4.15)
+			(end 11.45 -4.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9daca64d-8ece-4fd5-bb7a-e8ae6cb6ff02")
+		)
+		(fp_line
+			(start -4.65 -1.85)
+			(end -1.6 -4.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a8ae4032-1508-4a8c-8c58-73f7efee9356")
+		)
+		(fp_line
+			(start -4.65 1.85)
+			(end -4.65 -1.85)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8397d75c-99dd-4652-a9b1-0d8170715165")
+		)
+		(fp_line
+			(start -1.6 -4.6)
+			(end 11.85 -4.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "d899be42-d7da-432b-9bb7-bd1961629f30")
+		)
+		(fp_line
+			(start -1.6 4.6)
+			(end -4.65 1.85)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "332a8ec8-e83f-448c-963d-841001f2355a")
+		)
+		(fp_line
+			(start 11.85 -4.6)
+			(end 11.85 4.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f496389c-a52f-424c-b0b6-a1f64f092b37")
+		)
+		(fp_line
+			(start 11.85 4.6)
+			(end -1.6 4.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a2a48a8a-d33d-4c83-83e4-674ac11abcc9")
+		)
+		(fp_line
+			(start -4.15 -1.55)
+			(end -4.15 1.55)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "972a30c4-7733-47de-ac5b-fed81a3ae713")
+		)
+		(fp_line
+			(start -4.15 1.55)
+			(end -1.4 4.05)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "14a18d0f-f662-4cc5-9924-eb1911d85ccf")
+		)
+		(fp_line
+			(start -1.4 -4.05)
+			(end -4.15 -1.55)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "998d59ba-28c3-4948-804f-8986b8919ef4")
+		)
+		(fp_line
+			(start -1.4 4.05)
+			(end 11.35 4.05)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ffad93f3-9e77-46dd-b3ef-f5fa51d0db66")
+		)
+		(fp_line
+			(start 11.35 -4.05)
+			(end -1.4 -4.05)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bf65457f-6336-4736-babd-9e076b59a649")
+		)
+		(fp_line
+			(start 11.35 4.05)
+			(end 11.35 -4.05)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "edfec355-7245-49ad-ad13-7de05bea346d")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 3.6 0.05 0)
+			(layer "F.Fab")
+			(uuid "d8351984-fccf-4b4c-8b05-a7f7fb8844c7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole roundrect
+			(at 0 0)
+			(size 6 6)
+			(drill 4.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.25)
+			(net "+12V")
+			(pinfunction "Pin_1_1")
+			(pintype "passive")
+			(uuid "655f0c14-331e-4271-803c-a2ac9db76bee")
+		)
+		(pad "2" thru_hole circle
+			(at 7.2 0)
+			(size 6 6)
+			(drill 4.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pinfunction "Pin_2_2")
+			(pintype "passive")
+			(uuid "9f2cd5ba-e1d3-47a2-be9c-11f5beb9eae3")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT60-M_1x02_P7.2mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Package_TO_SOT_THT:TO-92_Inline"
 		(layer "F.Cu")
 		(uuid "16f9dff7-5c8f-4295-916b-c6270174c5b7")
@@ -800,7 +1093,7 @@
 		(property ki_fp_filters "TO?92*")
 		(path "/ce655a3c-0094-4c9b-b72c-a1c03aaa58c2")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1035,7 +1328,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7ea08559-8b0d-444e-8fa9-088895bff456")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1255,7 +1548,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/69d4e48d-65ae-4e32-9d32-8f88a4100368")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1496,7 +1789,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/765b640d-a354-4f57-9142-f4fcbdfc389b")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1766,7 +2059,7 @@
 		(property ki_fp_filters "TO?92*")
 		(path "/59acd554-2e23-4b69-a239-58327374a875")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2019,7 +2312,7 @@
 		(property ki_fp_filters "TO?92*")
 		(path "/119b86fb-f00b-4fd7-b65c-ac08e0087c8c")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2254,7 +2547,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/510c400a-2410-46b0-a7fb-1072fc4f848b")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2474,7 +2767,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/15410ceb-c392-4067-bd32-f5f5506849a5")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2726,7 +3019,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/24dbff15-7da9-47fc-9a67-107d53342895")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2978,7 +3271,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/5429c81e-70e1-4606-bbf9-af1693c90e44")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3265,7 +3558,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/fb50216e-3d5f-4df5-b7ac-4ea7328accf5")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3485,7 +3778,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/400412e4-5379-4f9d-9e59-856d4c60e5ef")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3672,6 +3965,299 @@
 			)
 		)
 	)
+	(footprint "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical"
+		(layer "F.Cu")
+		(uuid "8460e20d-dfbe-4af5-957f-9a7500cc0884")
+		(at 178.9 102.5)
+		(descr "AMASS female XT60, through hole, vertical, https://www.tme.eu/Document/2d152ced3b7a446066e6c419d84bb460/XT60%20SPEC.pdf")
+		(tags "XT60 female vertical")
+		(property "Reference" "J6"
+			(at 3.6 -5.3 180)
+			(layer "F.SilkS")
+			(uuid "9dbfb018-b89a-4b7e-82f7-0c9a54324277")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 3.6 5.4 0)
+			(layer "F.Fab")
+			(uuid "2b5ade14-c2c5-4eb9-8b27-fa1c0d2bca1d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f55e1c05-f46c-4247-a782-18ac2181e924")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2989173-7b2f-499c-8840-3f05981683fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
+		(path "/4277c753-618a-45e0-80d3-5c3dcb6510d0")
+		(sheetname "/")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -4.25 -1.6)
+			(end -4.25 1.55)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0e86f5fb-c8ec-48ab-886d-af5cc3290928")
+		)
+		(fp_line
+			(start -4.25 1.55)
+			(end -1.4 4.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6e673a27-33c4-40c6-b381-bd4eac0a6a30")
+		)
+		(fp_line
+			(start -1.4 -4.15)
+			(end -4.25 -1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1999cff4-a7e7-48b0-b8d1-29e3dc43455c")
+		)
+		(fp_line
+			(start -1.4 4.15)
+			(end 11.45 4.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "07742270-2fd4-4592-88c9-a6e6fb3046a2")
+		)
+		(fp_line
+			(start 11.45 -4.15)
+			(end -1.4 -4.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "37c499c5-962b-4bdf-accd-8ddfeb8ffaf6")
+		)
+		(fp_line
+			(start 11.45 4.15)
+			(end 11.45 -4.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "09aa5111-07a9-4869-8825-8bab8ef88d17")
+		)
+		(fp_line
+			(start -4.65 -1.85)
+			(end -1.6 -4.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e364e8b7-abea-44fd-af88-0555acec739d")
+		)
+		(fp_line
+			(start -4.65 1.85)
+			(end -4.65 -1.85)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6492a3b2-6661-4699-9ad4-6dd3c664722a")
+		)
+		(fp_line
+			(start -1.6 -4.6)
+			(end 11.85 -4.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "6530950e-1478-4cc1-8183-063b9263013c")
+		)
+		(fp_line
+			(start -1.6 4.6)
+			(end -4.65 1.85)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "adf672dc-8b4b-4cb4-b99d-81b77a713dc7")
+		)
+		(fp_line
+			(start 11.85 -4.6)
+			(end 11.85 4.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "21fcaccf-e7a5-41ba-8064-ad53a84b0e90")
+		)
+		(fp_line
+			(start 11.85 4.6)
+			(end -1.6 4.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "40d4e556-1081-41b9-8a1f-b81bfdf0aa7b")
+		)
+		(fp_line
+			(start -4.15 -1.55)
+			(end -4.15 1.55)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5133a8a6-82c3-401a-9d0a-86e72e9cde0f")
+		)
+		(fp_line
+			(start -4.15 1.55)
+			(end -1.4 4.05)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "b361d68b-ca17-45fa-b71d-92130e9d1ecc")
+		)
+		(fp_line
+			(start -1.4 -4.05)
+			(end -4.15 -1.55)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2c6671d4-ceb8-4be3-a421-865c433324ac")
+		)
+		(fp_line
+			(start -1.4 4.05)
+			(end 11.35 4.05)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5b3fd7fa-adc5-4b4a-a46e-e9629f58c0b2")
+		)
+		(fp_line
+			(start 11.35 -4.05)
+			(end -1.4 -4.05)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f4cb07ea-f6f8-4ecd-83e2-f94f745933e6")
+		)
+		(fp_line
+			(start 11.35 4.05)
+			(end 11.35 -4.05)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d6180b3b-ed62-471d-b2d7-16c3fd9903f9")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 3.6 0.05 0)
+			(layer "F.Fab")
+			(uuid "ae4d4d28-2c97-4c81-a9f3-dbb1e4284e81")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole roundrect
+			(at 0 0)
+			(size 6 6)
+			(drill 4.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.25)
+			(net "+12V")
+			(pinfunction "Pin_1_1")
+			(pintype "passive")
+			(uuid "91df40c2-104a-4a70-b749-c9fb5cc0c70b")
+		)
+		(pad "2" thru_hole circle
+			(at 7.2 0)
+			(size 6 6)
+			(drill 4.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pinfunction "Pin_2_2")
+			(pintype "passive")
+			(uuid "44aed690-2ec8-461b-b848-33e8612fa284")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT60-M_1x02_P7.2mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "952884c5-96dd-4060-a461-0c8539148098")
@@ -3737,7 +4323,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/d1f841c0-c420-4092-967e-5f4240a60491")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4022,7 +4608,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/23a975f6-1804-488b-95df-72344a03f45b")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4242,7 +4828,7 @@
 		(property ki_fp_filters "DIP*W7.62mm*")
 		(path "/28abd9e3-d31e-4352-8419-1c449f601b19")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4647,7 +5233,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/cb97219b-bad3-4c37-92f1-b9cdda897251")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4867,7 +5453,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/483be870-ff1e-4360-bd31-eaf7ae434a9b")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5154,7 +5740,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/6d7b8609-6778-46a0-8f65-1c8d7254fea9")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5312,7 +5898,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/00000000-0000-0000-0000-000059ad464a")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6015,7 +6601,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/2e9a4afe-4d9a-4017-a3c9-917c8ade17e2")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6316,7 +6902,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/15024776-c377-4032-82f1-20e4e44c4298")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6568,7 +7154,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/1aae000c-c388-4b7f-8641-b761c1011e67")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6820,7 +7406,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/7556ce2b-65b0-4f74-a632-ce6d825ee377")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7061,7 +7647,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/2d94bf8b-ae7d-4145-8bf2-24be8a5c7e25")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7281,7 +7867,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/c3954a79-6621-40a9-9eba-262d0d214f5d")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7533,7 +8119,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0f7872a7-de47-41d5-a21f-9934102d3a5f")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7713,7 +8299,7 @@
 		(property ki_fp_filters "DIP*W7.62mm*")
 		(path "/38b2bf75-db79-4f2e-9940-e9cdf5b5d031")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8053,6 +8639,299 @@
 			)
 		)
 	)
+	(footprint "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical"
+		(layer "F.Cu")
+		(uuid "f501bd0e-756b-4adf-a0d2-dd04235f41c7")
+		(at 178.9 82)
+		(descr "AMASS female XT60, through hole, vertical, https://www.tme.eu/Document/2d152ced3b7a446066e6c419d84bb460/XT60%20SPEC.pdf")
+		(tags "XT60 female vertical")
+		(property "Reference" "J4"
+			(at 3.6 -5.3 180)
+			(layer "F.SilkS")
+			(uuid "9dc0e50e-6026-40de-9b15-22823c741d95")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 3.6 5.4 0)
+			(layer "F.Fab")
+			(uuid "9f51ca27-0fc6-4c5e-8bd4-468e022a2d2d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a700c8c-5fd3-4ba3-94d1-18a8883e108b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "545da406-aceb-4080-99cb-89afb09b33f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
+		(path "/0632b036-e005-45ed-b0ae-050037e0be1a")
+		(sheetname "/")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -4.25 -1.6)
+			(end -4.25 1.55)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "d964592e-4f24-4e3e-8f6b-9221532abef6")
+		)
+		(fp_line
+			(start -4.25 1.55)
+			(end -1.4 4.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "24f9e7bd-3689-443e-b272-0aa5e702dbf1")
+		)
+		(fp_line
+			(start -1.4 -4.15)
+			(end -4.25 -1.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4ef5767d-7e40-4a02-93a1-d34e8dcee10d")
+		)
+		(fp_line
+			(start -1.4 4.15)
+			(end 11.45 4.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "17d6ce89-a2a5-41eb-8658-c5080e56b303")
+		)
+		(fp_line
+			(start 11.45 -4.15)
+			(end -1.4 -4.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "48ca7b09-74fd-405f-9bbd-ba3851f1b2fc")
+		)
+		(fp_line
+			(start 11.45 4.15)
+			(end 11.45 -4.15)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4873b497-669e-4f81-8672-0b500377ce77")
+		)
+		(fp_line
+			(start -4.65 -1.85)
+			(end -1.6 -4.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "38d2c3c8-3d1a-46e2-a5ad-025897c9b26d")
+		)
+		(fp_line
+			(start -4.65 1.85)
+			(end -4.65 -1.85)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f3c0b124-160a-4f28-ad8b-acae13c99e7b")
+		)
+		(fp_line
+			(start -1.6 -4.6)
+			(end 11.85 -4.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "4666ff0b-b160-40ea-85f2-31a6fc2c723d")
+		)
+		(fp_line
+			(start -1.6 4.6)
+			(end -4.65 1.85)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ba23c33d-31dd-4a43-a877-265884fb2e8d")
+		)
+		(fp_line
+			(start 11.85 -4.6)
+			(end 11.85 4.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "4c191a65-c191-4664-af26-3140fabecb57")
+		)
+		(fp_line
+			(start 11.85 4.6)
+			(end -1.6 4.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0cf34f93-8b17-4b08-8712-54e31c51e15d")
+		)
+		(fp_line
+			(start -4.15 -1.55)
+			(end -4.15 1.55)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "78576362-d122-45de-88c6-7833d3797dd0")
+		)
+		(fp_line
+			(start -4.15 1.55)
+			(end -1.4 4.05)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "eba60d40-5770-46c2-9dca-b1409bc90a0c")
+		)
+		(fp_line
+			(start -1.4 -4.05)
+			(end -4.15 -1.55)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e6c47af7-afae-44bb-8e7a-4fb05e06c0df")
+		)
+		(fp_line
+			(start -1.4 4.05)
+			(end 11.35 4.05)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "fee1dc3e-5755-4441-ade2-3df1765c3c95")
+		)
+		(fp_line
+			(start 11.35 -4.05)
+			(end -1.4 -4.05)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cf06d47c-b0cc-482e-9960-52bdfb23443a")
+		)
+		(fp_line
+			(start 11.35 4.05)
+			(end 11.35 -4.05)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "0eec227d-6222-443d-8723-b3ca0dba9e3e")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 3.6 0.05 0)
+			(layer "F.Fab")
+			(uuid "d11abb80-4765-44a0-85b9-d8301a62efd4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole roundrect
+			(at 0 0)
+			(size 6 6)
+			(drill 4.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(roundrect_rratio 0.25)
+			(net "+12V")
+			(pinfunction "Pin_1_1")
+			(pintype "passive")
+			(uuid "3cee24e3-ae1b-46e8-9f93-b2dd483896cb")
+		)
+		(pad "2" thru_hole circle
+			(at 7.2 0)
+			(size 6 6)
+			(drill 4.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pinfunction "Pin_2_2")
+			(pintype "passive")
+			(uuid "ffd5c931-c943-416b-9be2-9a014857a554")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_AMASS.3dshapes/AMASS_XT60-M_1x02_P7.2mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "f76bb618-457d-4757-acb2-202e9fc859ef")
@@ -8118,7 +8997,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/17d26949-01e9-4e6c-9062-1f5b210745dd")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8330,7 +9209,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/8a0e889d-4967-4972-b41c-81eb94b88ea2")
 		(sheetname "/")
-		(sheetfile "BRC_RaspberryPI_Hat (3).kicad_sch")
+		(sheetfile "BRC_RaspberryPI_Hat.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8568,7 +9447,7 @@
 	)
 	(gr_rect
 		(start 41.5 74)
-		(end 179 141)
+		(end 195 142.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -8584,6 +9463,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "06c8875e-2b4a-4b15-a8cf-e0f3223420d5")
+	)
+	(segment
+		(start 116.629138 90.03)
+		(end 116.27 90.03)
+		(width 2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "122eddb0-9f47-45e4-81fe-8cd4b91a24e9")
 	)
 	(segment
 		(start 58.5 87)
@@ -8610,6 +9497,22 @@
 		(uuid "3c9e6dc0-52a8-47a3-b6c6-7cb7d2d727d8")
 	)
 	(segment
+		(start 169.1 119.4)
+		(end 170.5 118)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "7442ea79-4f16-42a0-9d2d-a7e6335763a8")
+	)
+	(segment
+		(start 143.5 93.46)
+		(end 143.5 96)
+		(width 2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "7707d0e3-cbe2-4af2-9c74-89227b0679e1")
+	)
+	(segment
 		(start 170.6 130)
 		(end 169.1 131.5)
 		(width 0.2)
@@ -8626,14 +9529,6 @@
 		(uuid "80f60f11-50ff-4aa1-8d4c-c83dc36f6a80")
 	)
 	(segment
-		(start 170.5 130.1)
-		(end 169.1 131.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "adaac0b9-0b66-47bf-ac75-b9fc0a0dca7d")
-	)
-	(segment
 		(start 81.5 97.5)
 		(end 89.96 97.5)
 		(width 0.2)
@@ -8642,12 +9537,28 @@
 		(uuid "bd06ae61-f968-4e7b-a674-5226c802b1ed")
 	)
 	(segment
+		(start 59.845 113.805)
+		(end 60 113.96)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "c3a3ff1e-11c5-4e96-a34d-b7bb08a63695")
+	)
+	(segment
 		(start 79.5 99.5)
 		(end 81.5 97.5)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "cbf97deb-c4e2-488a-acad-29492a4b8a2a")
+	)
+	(segment
+		(start 169.1 131.5)
+		(end 170.5 130.1)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "d2fd45e4-4fa0-4d57-802c-85931876d096")
 	)
 	(segment
 		(start 59.723274 103.5)
@@ -8706,6 +9617,14 @@
 		(uuid "ef5255d5-13f1-4ccf-8104-076a37e677e2")
 	)
 	(segment
+		(start 178.9 102.5)
+		(end 178.9 103.525)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "+12V")
+		(uuid "0a4c0060-db1c-4451-855e-1bcd2d00acca")
+	)
+	(segment
 		(start 135.88 103.62)
 		(end 136.98 102.52)
 		(width 0.2)
@@ -8714,12 +9633,36 @@
 		(uuid "14c08d06-b818-4601-8535-333ab0091224")
 	)
 	(segment
-		(start 164.55 116.75)
-		(end 163.3 118)
-		(width 0.2)
+		(start 164.55 102.642462)
+		(end 164.55 103.525)
+		(width 2)
 		(layer "F.Cu")
 		(net "+12V")
-		(uuid "1d79b797-682d-4928-89e9-e96702d03b71")
+		(uuid "1ccb3541-ef5f-4d7d-9af2-bfabcef6ec32")
+	)
+	(segment
+		(start 178.9 82)
+		(end 178.9 102.5)
+		(width 2)
+		(layer "F.Cu")
+		(net "+12V")
+		(uuid "248d64a6-d173-4d44-ac55-066b57f62410")
+	)
+	(segment
+		(start 165.592462 101.6)
+		(end 164.55 102.642462)
+		(width 2)
+		(layer "F.Cu")
+		(net "+12V")
+		(uuid "2ad8a61e-7fb4-4355-925f-0ff86319f026")
+	)
+	(segment
+		(start 164.55 116.75)
+		(end 163.3 118)
+		(width 2)
+		(layer "F.Cu")
+		(net "+12V")
+		(uuid "4c96f75a-5fe1-4de7-843c-f016ba520f3e")
 	)
 	(segment
 		(start 136.98 102.52)
@@ -8730,6 +9673,14 @@
 		(uuid "653c9172-bff9-4df8-a18c-035a8a5317b8")
 	)
 	(segment
+		(start 178 101.6)
+		(end 165.592462 101.6)
+		(width 2)
+		(layer "F.Cu")
+		(net "+12V")
+		(uuid "717bd76d-491d-47a1-92ac-cf8fac6c9af0")
+	)
+	(segment
 		(start 163.545 102.52)
 		(end 164.55 103.525)
 		(width 0.2)
@@ -8738,12 +9689,20 @@
 		(uuid "958204e0-717e-4727-a992-ff43a37fc1e5")
 	)
 	(segment
-		(start 164.55 103.525)
-		(end 164.55 116.75)
-		(width 0.2)
+		(start 178.9 102.5)
+		(end 178 101.6)
+		(width 2)
 		(layer "F.Cu")
 		(net "+12V")
-		(uuid "ebaaa169-b3a9-48dd-9be4-92d657341e18")
+		(uuid "ee3981de-d4ee-45bb-b714-0a753933c19b")
+	)
+	(segment
+		(start 164.55 103.525)
+		(end 164.55 116.75)
+		(width 2)
+		(layer "F.Cu")
+		(net "+12V")
+		(uuid "f5800dde-d78d-4bfd-b4e6-462cc7925ffd")
 	)
 	(segment
 		(start 140.02 118.255635)
@@ -8858,14 +9817,6 @@
 		(uuid "4713f42d-6cfd-4444-bc2a-0ab6c4035d46")
 	)
 	(segment
-		(start 156 86)
-		(end 156 85.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+5V")
-		(uuid "48c8ae31-f0b7-4480-a494-740087b78d84")
-	)
-	(segment
 		(start 139.68 124.32)
 		(end 133.5 130.5)
 		(width 0.2)
@@ -8880,14 +9831,6 @@
 		(layer "F.Cu")
 		(net "+5V")
 		(uuid "5845ff42-02e8-4f3e-8066-a9f3b8cb11b9")
-	)
-	(segment
-		(start 154.5 87.5)
-		(end 156 86)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "+5V")
-		(uuid "812c035a-5603-48c6-b161-b99632779c23")
 	)
 	(segment
 		(start 138.92 81.26)
@@ -9041,22 +9984,6 @@
 		(net "+5V")
 		(uuid "3c7d2737-a41f-4093-a1b4-e7b0ba03e15a")
 	)
-	(via
-		(at 156 85.5)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "+5V")
-		(uuid "910cb18f-122f-423a-a306-d8b461ad1192")
-	)
-	(segment
-		(start 145 83)
-		(end 143.5 84.5)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "+5V")
-		(uuid "3bb71a54-e122-42c6-9d1e-39a6bb79a757")
-	)
 	(segment
 		(start 59.78 86.135)
 		(end 55.825 86.135)
@@ -9074,12 +10001,12 @@
 		(uuid "5ffa8a9b-9c39-4f82-abc7-5671f99701e9")
 	)
 	(segment
-		(start 153.5 83)
-		(end 145 83)
+		(start 143.5 85.84)
+		(end 145.16 87.5)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "+5V")
-		(uuid "77b6a871-318d-4d75-9ad7-b98d0994e14a")
+		(uuid "6c93c3e4-bdbb-46a7-b5fb-ddb9cd15c270")
 	)
 	(segment
 		(start 112.49 83.65)
@@ -9098,14 +10025,6 @@
 		(uuid "80e39790-471b-482c-a32d-118cdf6263bb")
 	)
 	(segment
-		(start 156 85.5)
-		(end 153.5 83)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "+5V")
-		(uuid "89e44acf-50d5-431f-a67a-ef4f104c8c21")
-	)
-	(segment
 		(start 145.5 87.84)
 		(end 145.5 107)
 		(width 0.2)
@@ -9122,20 +10041,20 @@
 		(uuid "a6239a0c-2901-4622-8da4-88d7aea45671")
 	)
 	(segment
+		(start 145.16 87.5)
+		(end 154.5 87.5)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "+5V")
+		(uuid "a70a1290-7a25-4fa3-9bfa-637d7def59c6")
+	)
+	(segment
 		(start 93.61 83.65)
 		(end 92.46 82.5)
 		(width 0.2)
 		(layer "B.Cu")
 		(net "+5V")
 		(uuid "ab282f1c-a272-43a5-8298-48f2d3d6562e")
-	)
-	(segment
-		(start 143.5 84.5)
-		(end 143.5 85.84)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "+5V")
-		(uuid "b2ccf2d6-120e-40e0-8107-35f15c6edfca")
 	)
 	(segment
 		(start 60.645 87)
@@ -10721,7 +11640,7 @@
 		)
 		(polygon
 			(pts
-				(xy 41.709878 73.5) (xy 41.29321 141) (xy 178.5 141) (xy 178.5 73.5)
+				(xy 42.5 72.5) (xy 42.5 142.5) (xy 195 142.5) (xy 195 72.5)
 			)
 		)
 	)

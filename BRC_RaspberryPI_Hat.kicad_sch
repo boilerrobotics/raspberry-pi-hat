@@ -6503,7 +6503,7 @@
 			(uuid "fd2c46a1-7aae-42a9-93da-4ab8c0ebf781")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR01")
 					(unit 1)
@@ -6578,7 +6578,7 @@
 			(uuid "fdfe2621-3322-4e6b-8d8a-a69772548e87")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR04")
 					(unit 1)
@@ -6653,7 +6653,7 @@
 			(uuid "6d128834-dfd6-4792-956f-f932023802bf")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR03")
 					(unit 1)
@@ -6846,9 +6846,91 @@
 			(uuid "782d2c1f-9599-409d-a3cc-c1b6fda247d8")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 29.21 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0632b036-e005-45ed-b0ae-050037e0be1a")
+		(property "Reference" "J4"
+			(at 31.75 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 31.75 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical"
+			(at 29.21 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 29.21 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ed52f31d-46ce-46df-9898-030dc54aa516")
+		)
+		(pin "2"
+			(uuid "2531abf4-77e5-4705-80e9-1b352425995b")
+		)
+		(instances
+			(project "BRC_RaspberryPI_Hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -6924,7 +7006,7 @@
 			(uuid "d3586e55-3720-458a-91e8-bc4b35d09baf")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR019")
 					(unit 1)
@@ -7003,7 +7085,7 @@
 			(uuid "612cb357-9b16-42d6-8421-5ffd33813793")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR042")
 					(unit 1)
@@ -7084,7 +7166,7 @@
 			(uuid "9ff3840e-e443-49e8-9fe8-411a314c02cc")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "C1")
 					(unit 1)
@@ -7194,7 +7276,7 @@
 			(uuid "6fdb53a0-a7dd-471c-894e-104d1a468f0c")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "Q2")
 					(unit 1)
@@ -7272,7 +7354,7 @@
 			(uuid "c7d289bc-5677-453d-8828-b31302432d89")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR018")
 					(unit 1)
@@ -7357,7 +7439,7 @@
 			(uuid "1ce5e420-76b4-4a0d-abc4-c27fd7771f57")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "Servo1")
 					(unit 1)
@@ -7442,7 +7524,7 @@
 			(uuid "7548b272-6cb5-4d80-a09f-3955cb63691f")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "Servo3")
 					(unit 1)
@@ -7522,7 +7604,7 @@
 			(uuid "9a21b51c-cc06-4309-9599-a6d4a59d2f87")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "R5")
 					(unit 1)
@@ -7607,7 +7689,7 @@
 			(uuid "b64f42f2-de52-4ecb-b60b-1587aa6cddb7")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "Servo7")
 					(unit 1)
@@ -7685,7 +7767,7 @@
 			(uuid "d6029aaa-72ac-48ee-b05c-53507ebb7993")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR030")
 					(unit 1)
@@ -7763,7 +7845,7 @@
 			(uuid "629c2328-0246-4fb1-be47-4aff856a156d")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR027")
 					(unit 1)
@@ -7844,7 +7926,7 @@
 			(uuid "7488f874-1953-4813-81b9-cd4227008ee3")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "R1")
 					(unit 1)
@@ -7929,7 +8011,7 @@
 			(uuid "bc8f3afa-4034-4953-adb0-268250344b1a")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "Servo6")
 					(unit 1)
@@ -8053,7 +8135,7 @@
 			(uuid "ebaa196b-9964-4d64-a0e4-072f0f1beae0")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "U2")
 					(unit 1)
@@ -8135,7 +8217,7 @@
 			(uuid "e7c75c04-c73b-40b7-844a-6f5a356aa6ed")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "R7")
 					(unit 1)
@@ -8217,7 +8299,7 @@
 			(uuid "6f67c3ec-2b14-4bbb-aa9e-0453232c57ba")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "J3")
 					(unit 1)
@@ -8296,7 +8378,7 @@
 			(uuid "051cb004-136b-4bf7-a70c-65187735947e")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#FLG04")
 					(unit 1)
@@ -8420,7 +8502,7 @@
 			(uuid "149cbc3e-2b07-40a3-af01-1db137ba43ed")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "U3")
 					(unit 1)
@@ -8499,7 +8581,7 @@
 			(uuid "837908d3-03d9-4269-8742-b7a120948664")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR020")
 					(unit 1)
@@ -8584,7 +8666,7 @@
 			(uuid "ac8ac980-c4c6-40ae-ab46-e489d513465c")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "Servo2")
 					(unit 1)
@@ -8663,9 +8745,91 @@
 			(uuid "99f34481-71b0-43d2-8c02-51eef1dc4cdc")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 29.21 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4277c753-618a-45e0-80d3-5c3dcb6510d0")
+		(property "Reference" "J6"
+			(at 31.75 113.0299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 31.75 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical"
+			(at 29.21 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 29.21 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "461d959d-e646-43b1-9bd0-67e7b3bbdf40")
+		)
+		(pin "2"
+			(uuid "5ebc90e3-a80d-4183-8413-0aef18a5896a")
+		)
+		(instances
+			(project "BRC_RaspberryPI_Hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -8743,7 +8907,7 @@
 			(uuid "d8307d78-9c27-4726-8324-ecb2ccfc08bc")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "JP1")
 					(unit 1)
@@ -8821,7 +8985,7 @@
 			(uuid "79c54c10-396f-48ac-8619-473f2cba3aa9")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR028")
 					(unit 1)
@@ -8903,7 +9067,7 @@
 			(uuid "78600ab3-6110-465b-bca2-834ed00f14c5")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "R6")
 					(unit 1)
@@ -8985,7 +9149,7 @@
 			(uuid "0c148653-ea72-46c7-aeb0-942582b5fbca")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "FP2")
 					(unit 1)
@@ -9064,7 +9228,7 @@
 			(uuid "3fece519-ba7a-4a34-bb2a-3503c5414c1a")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR039")
 					(unit 1)
@@ -9142,7 +9306,7 @@
 			(uuid "d642116e-3687-43ec-b8ef-809643d24f56")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR033")
 					(unit 1)
@@ -9221,7 +9385,7 @@
 			(uuid "28248bf6-731a-4f57-9978-10809ea46ec7")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR022")
 					(unit 1)
@@ -9302,7 +9466,7 @@
 			(uuid "dbe59a22-f661-4a8c-ac48-ca5e69f63f72")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "R2")
 					(unit 1)
@@ -9384,7 +9548,7 @@
 			(uuid "0f012049-c179-4421-b7fd-9c1002fc9f83")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "FP1")
 					(unit 1)
@@ -9461,7 +9625,7 @@
 			(uuid "95bb9371-29dc-486d-8319-3c992c77fef5")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR0101")
 					(unit 1)
@@ -9571,9 +9735,88 @@
 			(uuid "3ebf617e-6286-4b13-8a8c-9e0242987fa4")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 24.13 115.57 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5acf5082-a3e3-47c7-abc2-d2dc82a85c7f")
+		(property "Reference" "#PWR047"
+			(at 17.78 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 20.32 115.5699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 24.13 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 24.13 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "21498bd6-1c26-452a-bf2e-e4d640f00239")
+		)
+		(instances
+			(project "BRC_RaspberryPI_Hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -9649,7 +9892,7 @@
 			(uuid "a4854e6e-5dd0-4f70-a094-3e29415ab792")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#FLG01")
 					(unit 1)
@@ -9727,9 +9970,88 @@
 			(uuid "2e0aa34e-b414-4f6e-ab32-55bc53d255b5")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 24.13 113.03 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "655969d2-bd09-410f-ba6a-1675ac672e87")
+		(property "Reference" "#PWR044"
+			(at 27.94 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+12V"
+			(at 20.32 113.0299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 24.13 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 24.13 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "95fb5fa9-3609-4174-b827-e749b5ffc544")
+		)
+		(instances
+			(project "BRC_RaspberryPI_Hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -9806,7 +10128,7 @@
 			(uuid "20dc08dd-9e2f-43ed-93af-602e38de469c")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR040")
 					(unit 1)
@@ -9885,7 +10207,7 @@
 			(uuid "f418e4db-cdc3-4621-8980-8b833ebaaf6c")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR024")
 					(unit 1)
@@ -9967,7 +10289,7 @@
 			(uuid "69f191fc-83b9-4621-b50f-1cb14dd249b1")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "stirrer1")
 					(unit 1)
@@ -10045,9 +10367,88 @@
 			(uuid "57c4f1e0-e225-4381-a433-676af96fc3d5")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 24.13 92.71 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ba9c0af-0631-4291-9f91-850cebc5d27a")
+		(property "Reference" "#PWR045"
+			(at 17.78 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 20.32 92.7099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 24.13 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 24.13 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe9bdc1b-e494-4156-aae5-c250dc21b000")
+		)
+		(instances
+			(project "BRC_RaspberryPI_Hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -10142,7 +10543,7 @@
 			(uuid "c56f28bf-cf40-4e4e-a9f4-f21b10a5a1a0")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "U1")
 					(unit 1)
@@ -10224,7 +10625,7 @@
 			(uuid "ec99a413-e74b-4931-8f20-2b32b96a17a7")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "C2")
 					(unit 1)
@@ -10303,9 +10704,91 @@
 			(uuid "0eeac0e4-cb37-4e9a-bb59-ee2564abdffa")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 29.21 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6f764267-c553-48d3-8f83-460537f4df4f")
+		(property "Reference" "J5"
+			(at 31.75 100.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 31.75 102.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical"
+			(at 29.21 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 29.21 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2f84f2fa-caec-472b-b328-4748f933e5af")
+		)
+		(pin "2"
+			(uuid "b910252f-a344-4fdc-bdc7-69b30f9b945f")
+		)
+		(instances
+			(project "BRC_RaspberryPI_Hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -10385,9 +10868,88 @@
 			(uuid "1ecb45d7-8d86-4e10-be0b-d0fad5968e48")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "stirrer2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 24.13 100.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "75de1f5f-1b40-4ca6-af01-28fe045fa268")
+		(property "Reference" "#PWR037"
+			(at 27.94 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+12V"
+			(at 20.32 100.3299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 24.13 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 24.13 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "94a6fff9-4394-44f1-8b94-9b5b8c41e5ca")
+		)
+		(instances
+			(project "BRC_RaspberryPI_Hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -10470,7 +11032,7 @@
 			(uuid "daa5d803-e1e9-4d54-a167-9d944904c9ee")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "Servo8")
 					(unit 1)
@@ -10548,7 +11110,7 @@
 			(uuid "ce854678-ff4a-4d47-a1c9-cf4efb38848f")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR014")
 					(unit 1)
@@ -10630,7 +11192,7 @@
 			(uuid "40ea8133-001a-4344-98fa-202e8738c562")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "R3")
 					(unit 1)
@@ -10709,9 +11271,88 @@
 			(uuid "636cf843-efaa-4dc6-b711-975983036f67")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 24.13 102.87 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "85bd1a65-5a0e-4bf5-a1e9-612dea66ea3a")
+		(property "Reference" "#PWR046"
+			(at 17.78 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 20.32 102.8699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 24.13 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 24.13 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "446b5317-c934-46c8-a91b-e0b8d7b046b3")
+		)
+		(instances
+			(project "BRC_RaspberryPI_Hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -10787,7 +11428,7 @@
 			(uuid "ef933297-4e91-4e11-84bc-f16be8662c0d")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#FLG03")
 					(unit 1)
@@ -10869,7 +11510,7 @@
 			(uuid "3a5c0d26-e858-41fa-8768-5ecbc30cb74d")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "J2")
 					(unit 1)
@@ -10948,7 +11589,7 @@
 			(uuid "8d5bc6d3-065d-4807-bd3b-058a59226d61")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR09")
 					(unit 1)
@@ -11027,7 +11668,7 @@
 			(uuid "d47504b6-aff3-4fab-bc44-be8e047b4d99")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR010")
 					(unit 1)
@@ -11106,7 +11747,7 @@
 			(uuid "ab6acf42-e17e-4808-8103-6d62a3e00602")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR05")
 					(unit 1)
@@ -11185,7 +11826,7 @@
 			(uuid "7a5bd8a1-66e4-407b-8378-29a2921e5be5")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR034")
 					(unit 1)
@@ -11264,7 +11905,7 @@
 			(uuid "26fee0b0-a486-43e4-a615-c1ce5238f002")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR06")
 					(unit 1)
@@ -11343,7 +11984,7 @@
 			(uuid "cbe5013b-5222-4673-bc29-3a25033e21ca")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR07")
 					(unit 1)
@@ -11418,7 +12059,7 @@
 			(uuid "6d128834-dfd6-4792-956f-f932023802c0")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR0102")
 					(unit 1)
@@ -11500,7 +12141,7 @@
 			(uuid "867f3dae-c4d9-4b4b-9191-1a4cf5431be0")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "C3")
 					(unit 1)
@@ -11585,7 +12226,7 @@
 			(uuid "01b903eb-df85-4600-80cc-b1ea74e684c0")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "Servo5")
 					(unit 1)
@@ -11664,7 +12305,7 @@
 			(uuid "72efb7cc-c03a-46d6-95f8-bf9aac1b5a29")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR012")
 					(unit 1)
@@ -11744,7 +12385,7 @@
 			(uuid "4addb573-7247-4a30-a4e0-a7c01c916f8b")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "R8")
 					(unit 1)
@@ -11854,7 +12495,7 @@
 			(uuid "f8ccfa3e-99ff-418d-88c0-7ecd77f9dcac")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "Q1")
 					(unit 1)
@@ -11933,7 +12574,7 @@
 			(uuid "124a6e49-9391-43b7-8677-dadaa06dd207")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR023")
 					(unit 1)
@@ -12027,7 +12668,7 @@
 			(uuid "500af645-0dad-498f-9999-12f9d8ede114")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "Stepper1")
 					(unit 1)
@@ -12112,7 +12753,7 @@
 			(uuid "78de3292-ba91-4253-b734-ad09b107d372")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "Servo4")
 					(unit 1)
@@ -12190,9 +12831,88 @@
 			(uuid "2b1fada1-50b0-4e5a-82fb-a68db6a5e608")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR0103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+12V")
+		(at 24.13 90.17 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d82e7f45-3a74-4ce5-9789-ebacd973056e")
+		(property "Reference" "#PWR036"
+			(at 27.94 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+12V"
+			(at 20.32 90.1699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 24.13 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 24.13 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "59925ce6-9e7f-478a-ade0-98a7b72ddcaf")
+		)
+		(instances
+			(project "BRC_RaspberryPI_Hat"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -12268,7 +12988,7 @@
 			(uuid "7d632c74-0ba1-420e-a745-8b6ee3a134a3")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR021")
 					(unit 1)
@@ -12347,7 +13067,7 @@
 			(uuid "e87e4ad0-20c0-45e7-b3c7-811e5138686f")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR011")
 					(unit 1)
@@ -12425,7 +13145,7 @@
 			(uuid "5a6b5f6c-45a7-41e5-af0b-99b6e8f25bb5")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR02")
 					(unit 1)
@@ -12503,7 +13223,7 @@
 			(uuid "1644a07f-776d-44f3-80e4-b7d100586172")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR031")
 					(unit 1)
@@ -12582,7 +13302,7 @@
 			(uuid "c71bb42d-32d2-45e4-8404-9920af3c892c")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR041")
 					(unit 1)
@@ -12661,7 +13381,7 @@
 			(uuid "afeea949-6bdc-4bc0-86f0-ab3ba9427e36")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR08")
 					(unit 1)
@@ -12739,7 +13459,7 @@
 			(uuid "fbe41a01-36c1-482a-93b7-645eb8d9e934")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR029")
 					(unit 1)
@@ -12817,7 +13537,7 @@
 			(uuid "2ee21a9a-c561-4b9f-a75e-bd0ebd06e4fc")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR032")
 					(unit 1)
@@ -12896,7 +13616,7 @@
 			(uuid "711b40b4-0a87-49d5-b724-46f08c603d4e")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR013")
 					(unit 1)
@@ -12974,7 +13694,7 @@
 			(uuid "103e47de-5069-4833-a7f0-d0a0089a3e1c")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR015")
 					(unit 1)
@@ -13052,7 +13772,7 @@
 			(uuid "0f4c1bae-c987-4120-9d47-556d69515d93")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR025")
 					(unit 1)
@@ -13130,7 +13850,7 @@
 			(uuid "da0532f4-3df6-4f95-8789-18bf84ef4c06")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR016")
 					(unit 1)
@@ -13210,7 +13930,7 @@
 			(uuid "6f371fbf-efa7-4905-9248-38280c72583a")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "R4")
 					(unit 1)
@@ -13289,7 +14009,7 @@
 			(uuid "798fbf38-8803-4903-a624-83c98636a04d")
 		)
 		(instances
-			(project "BRC_RaspberryPI_Hat (3)"
+			(project "BRC_RaspberryPI_Hat"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR043")
 					(unit 1)
